@@ -105,7 +105,7 @@ export default function Index() {
 
   const header = (
     <View style={s.form}>
-      <Text style={s.judul}>☕ Katalog Kopi Aceh</Text>
+      <Text style={s.judul}>☕ Katalog Kopi Aceh (Edisi Kelas)</Text>
       {pesan !== "" && <Text style={s.pesan}>{pesan}</Text>}
       <TextInput
         style={s.input}
